@@ -38,6 +38,13 @@ gcd(t, t+1) = 1 forces t | m and then sigma(m)/m = 1 + 1/t forces m = t prime, i
 follows from sigma(2^a m) = (2^(a+1) - 1) sigma(m) and sigma*(2^a m) = (2^a + 1) sigma*(m). The step L => O uses that an
 odd perfect number is not squarefree (sigma of a squarefree m with two odd primes is divisible by 4). Verdict: correct.
 
+29 November 2026 (the guide, on the lab's server, before submission): the proof read again step by step, with the same
+conclusion (the reciprocal equation holds exactly for four times a perfect number, even or odd; an odd perfect number
+is not squarefree, so four times it is not nonunitary perfect); `python3 programs/compute.py` rerun (range 100000:
+nonunitary perfect 24, 112, 1984, 32512; the same four numbers for the reciprocal equation; identity PASS; equal to
+`verification/logs/producer.txt`) and `python3 verification/check.py` rerun (PASS). The live entry (revision #68 of
+16 Oct 2026) still states Lagneau's conjecture as a conjecture. Searches repeated: see `PRIOR-ART.md`.
+
 ## Verdict
 
 complete — the classification of 2 s0 - s1 = 1 and the equivalence of Lagneau's statement with Ligh-Wall plus no odd
