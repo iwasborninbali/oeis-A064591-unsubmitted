@@ -37,6 +37,8 @@ The producer checks the two conditions through 100000; an independently written 
 
 Lagneau stated the conjecture; Ligh and Wall stated the nonunitary-perfect classification and proved one direction. ChatGPT derived the reduction; Claude Code reviewed it. See [PRIOR-ART.md](PRIOR-ART.md).
 
+Found by the literature search of 29 Nov 2026 (see [PRIOR-ART.md](PRIOR-ART.md)): the first half of the result is implicit in Michel Lagneau's own OEIS entries of 2013: A139256 (the reciprocals of the even divisors of twice an even perfect number sum to 1, with proof), A224907 and A225241 (that sum is above 1 exactly for twice an abundant number and below 1 exactly for twice a deficient number). Since 2*s0(n) - s1(n) = s0(n/2) for even n, they give the characterisation n = 4P in one line. What this repository adds is the reduction of the conjecture of 2015 to the Ligh-Wall conjecture together with the nonexistence of odd perfect numbers.
+
 ## Reproduce
 
 Run `python3 programs/compute.py` and `python3 verification/check.py`, together under a second on the recorded machine. The former finds 24, 112, 1984, 32512 through 100000; the latter finds 24, 112, 1984 through 5000 and ends `PASS`. Complete logs are in `verification/logs/`.
