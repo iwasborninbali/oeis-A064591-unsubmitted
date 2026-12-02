@@ -1,7 +1,7 @@
 # OEIS A064591: reciprocal-divisor conjecture reduction (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 1 Dec 2026).
+**OEIS status: not submitted** (lab registry, 2 Dec 2026).
 
 - [A064591](https://oeis.org/A064591), Lagneau's conjecture equivalent to Ligh-Wall plus no odd perfect numbers: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): part (a) follows from classical facts and Lagneau's entries of 2013 (A139256, A224907, A225241); the reduction to Ligh-Wall plus no odd perf). Certificate: complete.
 
